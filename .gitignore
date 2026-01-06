@@ -1,0 +1,12 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Personal / Local files
+.agent/
+.gemini/
+scratchpad.md
+todo_local.md
+
+# Logs
+*.log
