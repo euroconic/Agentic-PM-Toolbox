@@ -1,11 +1,11 @@
-# Project Memory: [Project Name] 🧠
+# Project Memory: Agentic PM Toolbox 🧠
 
 *This file serves as the persistent memory for AI agents (Antigravity & Claude Code). It defines the rules, context, and architecture to ensure consistency across sessions.*
 
 ## 🎯 High-Level Context
-- **Vision**: [Briefly describe the product vision]
-- **Target Audience**: [e.g., Senior Software Engineers, Mid-market PMs]
-- **Core Value Prop**: [What is the "Superpower" this product provides?]
+- **Vision**: Empower Product Managers to transition into AI-native development by providing high-fidelity personas and automated SOPs.
+- **Target Audience**: Product Managers, Technical Founders, and AI Product Engineers.
+- **Core Value Prop**: Bridges the gap between traditional PM strategy and agentic development workflows.
 
 ## 🛠️ Tech Stack & Environment
 - **Frameworks**: [e.g., Next.js, FastAPI, LangGraph]
@@ -17,6 +17,7 @@
 - **Communication Tone**: [e.g., Professional engineering tone, concise, no fluff]
 - **Verification Requirement**: "Every prompt change must be verified against the Golden Dataset in `evals/`."
 - **Safety Guardrail**: "Never commit raw API keys or PII to the repository."
+- **CRITICAL RELEASE RULE**: "NEVER push to GitHub or run a release command until the USER explicitly provides the command: `Release_Github_OK`."
 
 ## 📂 Key File Map
 - `/docs`: High-level strategy and PRDs.

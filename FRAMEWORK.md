@@ -46,6 +46,12 @@ AI is non-deterministic. Your UI and product logic must be resilient.
 - **The Designer**: Bridges the non-deterministic output with a premium user experience.
 - **The Engineer**: Orchestrates the multi-agent bus and external tool integrations.
 
+## 9. Security & Release Lock 🔒
+
+To maintain total human control over the public repository:
+- **Command Lock**: No agent is permitted to push to `origin main` or create a new public release without first receiving the secret passphrase: `Release_Github_OK`.
+- **Pre-Release Audit**: Before the lock is released, the PM must conduct a manual audit of the `walkthrough.md` and the diff of the proposed release.
+
 ## 5. The Agentic Loop: Plan -> Review -> Execute
 
 Working with a "Global Junior Engineer" requires a structured cadence to minimize waste and maximize quality.
@@ -62,6 +68,21 @@ Passive prompting is dead. Elite Agentic PMs use **Context Engineering** to stee
 - **Persistent Memory**: Use a `CLAUDE.md` (or similar) file to store the "Rules of the Game"—style guides, architectural decisions, and active focus areas. This ensures the agent doesn't "forget" the vision across sessions.
 - **Role Isolation**: instead of one "Mega-Prompt," use specialized **Personas**. Load only what the agent needs for the current task to save tokens and maintain focus.
 - **The "Ground Truth"**: Always maintain a folder of "Ground Truth" documents (transcripts, refined PRDs, example code) that the agent can reference as a quality benchmark.
+
+## 7. Model Tiering: Builders vs. Features
+
+Elite PMs layer models to optimize for both development speed and app performance.
+
+- **Builder Models (Tier 1)**: High-reasoning cloud LLMs (Claude, Gemini 2.0) that act as your Development Swarm.
+- **Feature Models (Tier 2)**: Specialized, quantized local models (Whisper, Llama 3B) that run inside your app to provide sub-second latency and total privacy.
+
+## 8. Agentic LUX (Low-friction User Experience)
+
+Designing for AI is about **Invisibility**.
+
+- **Vanishing UI**: Move the feedback loops directly into the user's focus area (The "Floating Pill").
+- **Physical Trust**: Use tactile controls (Hold-to-Talk) to solve the privacy "Anxiety" of AI systems.
+- **Micro-Feedback**: Turn technical "Black Boxes" (latency) into trust-building moments using reactive animations and haptic confirmation.
 
 ---
 *The Framework is a living document. Architected with Google Antigravity & Gemini 2.0.*

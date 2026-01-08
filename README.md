@@ -9,6 +9,7 @@ This repository is not just a collection of prompts; it's a **Product Operating 
 In the past, PMs "prompted" LLMs for content. Today, Agentic PMs **orchestrate** teams of specialized AI agents to discover, build, and verify products. We focus on:
 - **Context over Content**: Providing the right files, data, and mental models to the Agent.
 - **The "Global Junior Engineer"**: Treat the Agent as an elite junior engineer—immense knowledge, but needs clear context and specific instructions.
+- **Agent Swarms**: Move beyond single-agent coding to orchestrating teams of specialized AI experts (UX, ML, Systems) working in parallel.
 - **Iterative Refinement**: Moving from a "vibe" to a verified implementation through continuous feedback.
 - **Verification Loops**: Using automated Evals to ensure the Agent's output meets high-quality standards.
 
@@ -22,13 +23,14 @@ In the past, PMs "prompted" LLMs for content. Today, Agentic PMs **orchestrate**
 | [PROMPT_LIBRARY.md](./PROMPT_LIBRARY.md) | A curated set of "Golden Prompts" categorized by PDLC phase. |
 | [PERSONAS/](./PERSONAS/) | High-fidelity system prompts for critical roles (Head of Product, Senior PM, EM, etc.). |
 | [SOPs/](./SOPs/) | Standard Operating Procedures for automating repetitive PM tasks. |
+| [TEMPLATES/](./TEMPLATES/) | Industry-standard document templates (SRS, PRD, etc.). |
 | [CLAUDE.md](./CLAUDE.md) | The **Project Memory** template for persistent context (Cross-platform). |
 
-## 🛠️ Getting Started with Antigravity
+## 🚀 Quick Start (Day 0)
 
-1. **Clone this repo** into your Antigravity workspace.
-2. **Set your Persona**: Reference the `.md` files in `/PERSONAS` to give your Agent a specific professional lens.
-3. **Run a Play**: Start with `Play 01: The Zero-to-MVP Sprint` in [PLAYBOOK.md](./PLAYBOOK.md).
+1.  **Onboarding**: Read the [GUIDE.md](./GUIDE.md) to understand the agentic lab setup.
+2.  **App Building**: If you are in **Antigravity**, follow the [BUILD_WITH_ANTIGRAVITY.md](./BUILD_WITH_ANTIGRAVITY.md) protocol to create your first app from scratch.
+3.  **Discovery**: Load a persona from `/PERSONAS` and run [SOP 01](./SOPs/SOP_01_Iron_PRD.md) to generate your first PRD.
 
 ## 🎓 Practice: The Antigravity PM Course
 
